@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Minimal defaults; layout and theme intentionally left to the project owner. */
+body { margin: 16px; font-family: system-ui, sans-serif; }
