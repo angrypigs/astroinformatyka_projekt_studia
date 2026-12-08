@@ -26,13 +26,18 @@ def prepare(path, source, size=2048):
     mag_limit = max(6 * 1.4826 * np.median(np.abs(mag-median)), .05)
     error_limit = np.median(err) + max(4*1.4826*np.median(np.abs(err-np.median(err))), .01)
     keep = finite & (np.abs(magnitude-median) <= mag_limit) & (error <= error_limit)
+    raw_plot = np.isfinite(time) & np.isfinite(magnitude)
+    stages = {'raw': {'x': time[raw_plot].tolist(), 'y': magnitude[raw_plot].tolist()}}
     time, mag, err = time[keep], magnitude[keep], error[keep]
+    stages['cleaned'] = {'x': time.tolist(), 'y': mag.tolist()}
     period = source['period_days']
     if period <= 0:
         raise ValueError('Period must be positive')
     phase = ((time-source['epoch_hjd_minus_2450000']) % period)/period
+    stages['folded'] = {'x': phase.tolist(), 'y': mag.tolist()}
     flux = 10**(-.4*(mag-np.median(mag)))
     flux_error = .4*np.log(10)*flux*err
+    stages['flux'] = {'x': phase.tolist(), 'y': flux.tolist()}
     bins = np.minimum((phase*128).astype(int),127)
     occupied = np.unique(bins)
     coverage = len(occupied)/128
@@ -40,15 +45,19 @@ def prepare(path, source, size=2048):
         raise ValueError(f'{path}: insufficient clean measurements or phase coverage')
     centers = (occupied+.5)/128
     values = np.array([np.average(flux[bins==i],weights=1/flux_error[bins==i]**2) for i in occupied])
+    stages['binned'] = {'x': centers.tolist(), 'y': values.tolist()}
     x = np.arange(size)/size
     table = np.interp(x,np.concatenate([centers-1,centers,centers+1]),np.tile(values,3))
+    stages['interpolated'] = {'x': x.tolist(), 'y': table.tolist()}
     table = savgol_filter(np.pad(table,50,mode='wrap'),101,3)[50:-50]
+    stages['smoothed'] = {'x': x.tolist(), 'y': table.tolist()}
     table -= table.mean()
+    stages['centered'] = {'x': x.tolist(), 'y': table.tolist()}
     peak = np.max(np.abs(table))
     if not np.isfinite(table).all() or peak<1e-12:
         raise ValueError(f'{path}: invalid or constant waveform')
     table /= peak
-    return {**source,'sample_count':size,'phase':x.tolist(),'samples':table.tolist(),
+    return {**source,'schema_version':2,'stages':stages,'sample_count':size,'phase':x.tolist(),'samples':table.tolist(),
             'quality':{'raw_observations':len(data),'clean_observations':len(time),
                        'phase_coverage_128':coverage,'mean_error_mag':float(err.mean())},
             'provenance':{'photometry_url':f"{BASE}/phot/I/{source['id']}.dat",

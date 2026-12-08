@@ -32,7 +32,7 @@ def wavetable(star_id: str):
     path = files().get(star_id)
     if path is None:
         raise HTTPException(status_code=404,detail='Unknown wavetable')
-    return FileResponse(path,media_type='application/json')
+    return FileResponse(path,media_type='application/json',headers={'Cache-Control':'no-store'})
 
 
 @app.get('/api/wavetables/{star_id}/audio')

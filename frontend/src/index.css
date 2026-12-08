@@ -1,4 +1,63 @@
 @import "tailwindcss";
 
-/* Minimal defaults; layout and theme intentionally left to the project owner. */
-body { margin: 16px; font-family: system-ui, sans-serif; }
+/* Central palette. Tailwind creates text-*, bg-*, border-* and stroke-* utilities. */
+@theme {
+    --color-foreground: #ffffff;
+    --color-surface: #000000;
+    --color-muted: #a8b6ca;
+    --color-emphasis: #bac3d8;
+    --color-divider: #4a4d50;
+    --color-control-border: #cdc0e1;
+    --color-accent: #7c3aed;
+    --color-accent-soft: #ddd6fe;
+    --color-accent-text: #6d28d9;
+    --color-chart: #7a56ce;
+    --color-chart-grid: #dddddd;
+}
+
+@layer base {
+    body {
+        margin: 16px;
+        font-family: system-ui, sans-serif;
+        color: var(--color-foreground);
+        background-color: var(--color-surface);
+    }
+    button,
+    input,
+    select,
+    textarea {
+        color: inherit;
+    }
+    select {
+        background-color: var(--color-surface);
+    }
+    input[type="range"] {
+        appearance: none;
+        width: 100%;
+        height: 0.5rem;
+        border-radius: 9999px;
+        background-color: var(--color-divider);
+        cursor: pointer;
+        accent-color: var(--color-accent);
+    }
+    input[type="range"]::-webkit-slider-thumb {
+        appearance: none;
+        width: 1.25rem;
+        height: 1.25rem;
+        border: 0;
+        border-radius: 50%;
+        background-color: var(--color-accent);
+        box-shadow: 0 4px 6px -1px var(--color-surface);
+    }
+    input[type="range"]::-moz-range-thumb {
+        width: 1.25rem;
+        height: 1.25rem;
+        border: 0;
+        border-radius: 50%;
+        background-color: var(--color-accent);
+        box-shadow: 0 4px 6px -1px var(--color-surface);
+    }
+    svg text {
+        fill: currentColor;
+    }
+}
