@@ -8,7 +8,7 @@ interface Props {
 
 export function WavetablePicker({ options, value, onChange }: Props) {
     return (
-        <div className="mb-4 flex flex-wrap items-center gap-2">
+        <div className="mb-4 flex flex-wrap justify-center items-center gap-2">
             <label htmlFor="wavetable">Gwiazda / wavetable</label>
             <select
                 id="wavetable"

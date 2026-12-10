@@ -53,18 +53,23 @@ export function startVoice(
     midi: number,
     settings: SynthSettings,
     start = context.currentTime,
+    onEnded?: () => void,
 ) {
     const oscillators: OscillatorNode[] = [];
     const nodes: AudioNode[] = [];
     const envelope = context.createGain();
     envelope.gain.setValueAtTime(0, start);
-    const attack = Math.max(0.005, settings.attack);
-    const decay = Math.max(0.005, settings.decay);
-    envelope.gain.linearRampToValueAtTime(1, start + attack);
-    envelope.gain.linearRampToValueAtTime(
-        settings.sustain,
-        start + attack + decay,
-    );
+    const attack = Math.max(0, settings.attack);
+    const decay = Math.max(0, settings.decay);
+    if (attack === 0) envelope.gain.setValueAtTime(1, start);
+    else envelope.gain.linearRampToValueAtTime(1, start + attack);
+    if (decay === 0)
+        envelope.gain.setValueAtTime(settings.sustain, start + attack);
+    else
+        envelope.gain.linearRampToValueAtTime(
+            settings.sustain,
+            start + attack + decay,
+        );
     const filter = context.createBiquadFilter();
     filter.type = "lowpass";
     filter.frequency.setValueAtTime(
@@ -94,12 +99,15 @@ export function startVoice(
         nodes.push(oscillator, gain, pan);
     }
     let released = false;
+    let killed = false;
     let ended = 0;
     for (const oscillator of oscillators)
         oscillator.onended = () => {
             ended++;
-            if (ended === oscillators.length)
+            if (ended === oscillators.length) {
                 nodes.forEach((node) => node.disconnect());
+                onEnded?.();
+            }
         };
     return {
         release(at = context.currentTime) {
@@ -115,13 +123,16 @@ export function startVoice(
                       : settings.sustain;
             envelope.gain.cancelScheduledValues(at);
             envelope.gain.linearRampToValueAtTime(value, at);
-            envelope.gain.linearRampToValueAtTime(0, at + settings.release);
+            if (settings.release === 0) envelope.gain.setValueAtTime(0, at);
+            else
+                envelope.gain.linearRampToValueAtTime(0, at + settings.release);
             oscillators.forEach((oscillator) =>
                 oscillator.stop(at + settings.release + 0.02),
             );
         },
         kill() {
-            if (released) return;
+            if (killed || ended === oscillators.length) return;
+            killed = true;
             released = true;
             envelope.gain.cancelScheduledValues(context.currentTime);
             envelope.gain.setTargetAtTime(0, context.currentTime, 0.005);

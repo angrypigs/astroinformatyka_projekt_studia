@@ -6,6 +6,7 @@ import { UsageScreen } from "./screens/UsageScreen";
 import { WavetablePicker } from "./components/WavetablePicker";
 import { WorkflowTabs, type WorkflowTab } from "./components/WorkflowTabs";
 import { DEFAULT_SETTINGS, type SynthSettings } from "./audio/synth";
+import { useLiveSynth } from "./hooks/useLiveSynth";
 
 export default function App() {
     const [data, setData] = useState<Wavetable[] | null>(null);
@@ -14,6 +15,8 @@ export default function App() {
     const [settings, setSettings] = useState<SynthSettings>(DEFAULT_SETTINGS);
     const [octave, setOctave] = useState(4);
     const [error, setError] = useState<string | null>(null);
+    const selected = data?.find((item) => item.id === selectedId) ?? data?.[0];
+    const live = useLiveSynth(selected?.samples, settings, octave);
     useEffect(() => {
         const controller = new AbortController();
         loadWavetables(controller.signal)
@@ -38,16 +41,16 @@ export default function App() {
             </p>
         );
     if (data === null) return <p>Wczytywanie…</p>;
-    if (!data.length)
+    if (!selected)
         return <p>Brak wavetabli. Uruchom skrypt prepare_wavetables.py.</p>;
-    const selected = data.find((item) => item.id === selectedId) ?? data[0];
     return (
-        <main className="max-w-5xl">
+        <main className="mx-auto w-full max-w-5xl">
             <WavetablePicker
                 options={data}
                 value={selected.id}
                 onChange={setSelectedId}
             />
+            {live.error && <p role="alert">{live.error}</p>}
             <WorkflowTabs value={tab} onChange={setTab} />
             <section
                 id="panel-preparation"
@@ -81,11 +84,11 @@ export default function App() {
             >
                 <UsageScreen
                     key={selected.id}
-                    wavetable={selected}
-                    settings={settings}
+                    composition={live.composition}
                     octave={octave}
                     onOctaveChange={setOctave}
-                    active={tab === "usage"}
+                    activeNotes={live.activeNotes}
+                    onStop={live.stopAll}
                 />
             </section>
         </main>

@@ -16,6 +16,10 @@
 }
 
 @layer base {
+    html {
+        /* Reserve scrollbar space even on short tabs; keep the centered layout fixed. */
+        scrollbar-gutter: stable both-edges;
+    }
     body {
         margin: 16px;
         font-family: system-ui, sans-serif;
@@ -48,6 +52,10 @@
         border-radius: 50%;
         background-color: var(--color-accent);
         box-shadow: 0 4px 6px -1px var(--color-surface);
+    }
+    input[type="range"]:focus,
+    input[type="range"]:focus-visible {
+        outline: none;
     }
     input[type="range"]::-moz-range-thumb {
         width: 1.25rem;

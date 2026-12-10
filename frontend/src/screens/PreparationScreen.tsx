@@ -1,5 +1,6 @@
 import type { ProcessingStage, Wavetable } from "../api";
 import { WavetablePlot } from "../components/WavetablePlot";
+import { ScreenHeader } from "../components/ScreenHeader";
 import { TransformationPlot } from "../components/TransformationPlot";
 
 const STAGES: {
@@ -84,13 +85,14 @@ interface Props {
 export function PreparationScreen({ selected }: Props) {
     return (
         <div className="max-w-5xl">
+            <ScreenHeader title="Przygotowanie / obróbka danych" />
             {selected.stages ? (
                 STAGES.map((stage) => (
                     <section key={stage.id} className="mb-8">
-                        <h2 className="mb-1 text-lg font-semibold">
+                        <h3 className="mb-2 text-lg font-semibold leading-7">
                             {stage.title}
-                        </h2>
-                        <p className="mb-3 text-sm text-muted">{stage.note}</p>
+                        </h3>
+                        <p className="mb-4 text-sm text-muted">{stage.note}</p>
                         <TransformationPlot
                             series={selected.stages![stage.id]}
                             title={stage.title}
@@ -107,11 +109,11 @@ export function PreparationScreen({ selected }: Props) {
                     scripts/prepare_wavetables.py --download i odśwież stronę.
                 </p>
             )}
-            <section>
-                <h2 className="mb-1 text-lg font-semibold">
+            <section className="[&_figure]:my-0">
+                <h3 className="mb-2 text-lg font-semibold leading-7">
                     09 / Normalizacja → gotowa wavetable
-                </h2>
-                <p className="text-sm text-muted">
+                </h3>
+                <p className="mb-4 text-sm text-muted">
                     Podzielenie przez największą wartość bezwzględną. Szczyt
                     amplitudy wynosi 1; to fala używana w syntezie.
                 </p>

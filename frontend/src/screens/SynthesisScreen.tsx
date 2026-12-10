@@ -7,6 +7,72 @@ import {
     type SynthSettings,
 } from "../audio/synth";
 import { AudioWaveform } from "../components/AudioWaveform";
+import { ScreenHeader } from "../components/ScreenHeader";
+import { AdsrEditor } from "../components/AdsrEditor";
+import { SliderControl } from "../components/SliderControl";
+
+interface SettingControl {
+    key: keyof SynthSettings;
+    label: string;
+    min: number;
+    max: number;
+    step: number;
+    unit?: string;
+}
+const SOUND_CONTROLS: SettingControl[] = [
+    { key: "voices", label: "Głosy unison", min: 1, max: 7, step: 1 },
+    {
+        key: "detune",
+        label: "Rozstrojenie",
+        min: 0,
+        max: 30,
+        step: 0.5,
+        unit: " ct",
+    },
+    { key: "width", label: "Szerokość stereo", min: 0, max: 1, step: 0.05 },
+    {
+        key: "cutoff",
+        label: "Filtr dolnoprzepustowy",
+        min: 200,
+        max: 16000,
+        step: 100,
+        unit: " Hz",
+    },
+    { key: "volume", label: "Głośność", min: 0, max: 0.6, step: 0.01 },
+];
+const ADSR_CONTROLS: SettingControl[] = [
+    {
+        key: "attack",
+        label: "Attack",
+        min: 0,
+        max: 2,
+        step: 0.001,
+        unit: " s",
+    },
+    {
+        key: "decay",
+        label: "Decay",
+        min: 0,
+        max: 2,
+        step: 0.001,
+        unit: " s",
+    },
+    {
+        key: "sustain",
+        label: "Sustain",
+        min: 0,
+        max: 1,
+        step: 0.01,
+    },
+    {
+        key: "release",
+        label: "Release",
+        min: 0,
+        max: 4,
+        step: 0.001,
+        unit: " s",
+    },
+];
 
 interface Props {
     wavetable: Wavetable;
@@ -76,130 +142,75 @@ export function SynthesisScreen({
             clearTimeout(timer);
         };
     }, [table, settings, base, hold, revision]);
-    function control(
-        key: keyof SynthSettings,
-        label: string,
-        min: number,
-        max: number,
-        step: number,
-        unit = "",
-    ) {
-        return (
-            <label className="flex flex-col gap-1" key={key}>
-                <span>
-                    {label}:{" "}
-                    <output>
-                        {settings[key]}
-                        {unit}
-                    </output>
-                </span>
-                <input
-                    aria-label={label}
-                    type="range"
-                    min={min}
-                    max={max}
-                    step={step}
-                    value={settings[key]}
-                    onChange={(event) =>
-                        onSettingsChange({
-                            ...settings,
-                            [key]: Number(event.target.value),
-                        })
-                    }
-                />
-            </label>
-        );
-    }
     return (
-        <section className="my-8 max-w-5xl border-t border-divider pt-5">
-            <h2 className="mb-4 text-xl font-semibold">
-                Synteza / unison i ADSR
-            </h2>
-            <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
-                {control("voices", "Głosy unison", 1, 7, 1)}
-                {control("detune", "Rozstrojenie", 0, 30, 0.5, " ct")}
-                {control("width", "Szerokość stereo", 0, 1, 0.05)}
-                {control(
-                    "cutoff",
-                    "Filtr dolnoprzepustowy",
-                    200,
-                    16000,
-                    100,
-                    " Hz",
-                )}
-                {control(
-                    "attack",
-                    "Attack / narastanie",
-                    0.005,
-                    2,
-                    0.005,
-                    " s",
-                )}
-                {control(
-                    "decay",
-                    "Decay / spadek do sustain",
-                    0.005,
-                    2,
-                    0.005,
-                    " s",
-                )}
-                {control(
-                    "sustain",
-                    "Sustain / poziom trzymanej nuty",
-                    0,
-                    1,
-                    0.05,
-                )}
-                {control(
-                    "release",
-                    "Release / wybrzmienie",
-                    0.02,
-                    4,
-                    0.02,
-                    " s",
-                )}
-                {control("volume", "Głośność", 0, 0.6, 0.01)}
-            </div>
-            <div className="my-4 grid grid-cols-2 items-end gap-4 md:grid-cols-3">
-                <label className="flex flex-col gap-1">
-                    <span>
-                        Oktawa: <output>{octave}</output>
-                    </span>
-                    <input
-                        aria-label="Oktawa"
-                        type="range"
-                        min="2"
-                        max="6"
-                        step="1"
-                        value={octave}
-                        onChange={(event) =>
-                            onOctaveChange(Number(event.target.value))
-                        }
-                    />
-                </label>
-                <label className="flex flex-col gap-1">
-                    <span>
-                        Przytrzymanie w próbce: <output>{hold} s</output>
-                    </span>
-                    <input
-                        aria-label="Przytrzymanie w próbce"
-                        type="range"
-                        min="0.3"
-                        max="5"
-                        step="0.1"
-                        value={hold}
-                        onChange={(event) =>
-                            setHold(Number(event.target.value))
-                        }
-                    />
-                </label>
-                <button
-                    className="justify-self-start rounded border px-3 py-1"
-                    onClick={() => setRevision((value) => value + 1)}
+        <section className="w-full">
+            <ScreenHeader title="Synteza / unison i ADSR" />
+            <section aria-labelledby="sound-controls-title" className="mb-8">
+                <h3
+                    id="sound-controls-title"
+                    className="mb-4 text-lg font-semibold"
                 >
-                    Renderuj ponownie
-                </button>
-            </div>
+                    Brzmienie i próbka
+                </h3>
+                <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
+                    {SOUND_CONTROLS.map(({ key, ...props }) => (
+                        <SliderControl
+                            key={key}
+                            {...props}
+                            value={settings[key]}
+                            onChange={(value) =>
+                                onSettingsChange({ ...settings, [key]: value })
+                            }
+                        />
+                    ))}
+                </div>
+                <div className="my-4 grid grid-cols-2 items-end gap-4 md:grid-cols-3">
+                    <SliderControl
+                        label="Oktawa"
+                        value={octave}
+                        onChange={onOctaveChange}
+                        min={2}
+                        max={6}
+                        step={1}
+                    />
+                    <SliderControl
+                        label="Przytrzymanie w próbce"
+                        value={hold}
+                        onChange={setHold}
+                        min={0.3}
+                        max={5}
+                        step={0.1}
+                        unit=" s"
+                    />
+                    <button
+                        className="justify-self-start rounded border px-3 py-1"
+                        onClick={() => setRevision((value) => value + 1)}
+                    >
+                        Renderuj ponownie
+                    </button>
+                </div>
+            </section>
+            <section aria-labelledby="adsr-controls-title" className="mb-8">
+                <h3
+                    id="adsr-controls-title"
+                    className="mb-4 text-lg font-semibold"
+                >
+                    ADSR
+                </h3>
+                <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+                    {ADSR_CONTROLS.map(({ key, ...props }) => (
+                        <SliderControl
+                            key={key}
+                            {...props}
+                            value={settings[key]}
+                            onChange={(value) =>
+                                onSettingsChange({ ...settings, [key]: value })
+                            }
+                        />
+                    ))}
+                </div>
+                <AdsrEditor settings={settings} onChange={onSettingsChange} />
+            </section>
             {error && <p role="alert">{error}</p>}
             <p role="status" className="h-6 text-sm">
                 {busy ? "Aktualizuję próbkę…" : "\u00a0"}
@@ -209,27 +220,19 @@ export function SynthesisScreen({
                     <div>
                         <p>Wynik: C{octave} · unison + filtr + ADSR · stereo</p>
                         <AudioWaveform audio={preview.audio} />
-                        <audio
-                            ref={previewPlayer}
-                            key={preview.url}
-                            controls
-                            src={preview.url}
-                            aria-label="Dźwięk po syntezie"
-                            onPlay={(event) => {
-                                if (busy) event.currentTarget.pause();
+                        <button
+                            type="button"
+                            className="mt-3 rounded border px-3 py-1 disabled:opacity-50"
+                            disabled={busy}
+                            onClick={() => {
+                                const link = document.createElement("a");
+                                link.href = preview.url;
+                                link.download = `${wavetable.id}_synth.wav`;
+                                link.click();
                             }}
-                        />
-                        <a
-                            className="ml-3 underline"
-                            href={preview.url}
-                            aria-disabled={busy}
-                            onClick={(event) => {
-                                if (busy) event.preventDefault();
-                            }}
-                            download={`${wavetable.id}_synth.wav`}
                         >
                             Pobierz WAV
-                        </a>
+                        </button>
                     </div>
                 )}
             </div>

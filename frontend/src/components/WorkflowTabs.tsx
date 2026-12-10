@@ -30,7 +30,7 @@ export function WorkflowTabs({
         <div
             role="tablist"
             aria-label="Etapy pracy"
-            className="mb-6 flex gap-1 border-b border-divider"
+            className="mb-6 flex gap-1 border-b border-divider justify-center"
         >
             {TABS.map((item, index) => (
                 <button
@@ -42,7 +42,7 @@ export function WorkflowTabs({
                     tabIndex={value === item.id ? 0 : -1}
                     onClick={() => onChange(item.id)}
                     onKeyDown={(event) => navigate(event, index)}
-                    className={`border-b-2 px-4 py-3 ${value === item.id ? "border-accent font-semibold text-accent-text" : "border-transparent text-muted hover:text-emphasis"}`}
+                    className={`border-b-2 px-4 py-3 font-semibold ${value === item.id ? "border-accent text-accent-text" : "border-transparent text-muted hover:text-emphasis"}`}
                 >
                     {item.label}
                 </button>

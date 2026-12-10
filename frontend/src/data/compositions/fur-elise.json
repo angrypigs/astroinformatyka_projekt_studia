@@ -1,0 +1,5443 @@
+{
+    "id": "fur-elise",
+    "title": "Dla Elizy (Für Elise), WoO 59",
+    "composer": "Ludwig van Beethoven",
+    "excerpt": "Wersja z MIDI bez powtórek — około 2 min 10 s.",
+    "source": {
+        "name": "Mutopia Project · Public Domain · Stelios Samelis",
+        "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931"
+    },
+    "duration": 130.416615,
+    "notes": [
+        {
+            "time": 0.0,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 0.208333,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 0.416666,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 0.625,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 0.833333,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 1.041666,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 1.249999,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 1.458333,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 1.666666,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 1.666666,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 1.874999,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 2.083333,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 2.291666,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 2.499999,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 2.708332,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 2.916666,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 2.916666,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 3.124999,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 3.333332,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 3.541665,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 3.749998,
+            "duration": 0.208333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 3.958332,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 4.166665,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 4.166665,
+            "duration": 0.416666,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 4.374998,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 4.583331,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 4.791665,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 4.999998,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 5.208331,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 5.416665,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 5.624998,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 5.833331,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 6.041664,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 6.249998,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 6.458331,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 6.666664,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 6.666664,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 6.874997,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 7.08333,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 7.291664,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 7.499997,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 7.70833,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 7.916664,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 7.916664,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 8.124997,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 8.33333,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 8.541663,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 8.749996,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 8.95833,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 9.166663,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 9.166663,
+            "duration": 0.833333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 9.374996,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 9.583329,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 9.999996,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 9.999996,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 10.208329,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 10.416662,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 10.624996,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 10.833329,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 11.041662,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 11.249996,
+            "duration": 0.208333,
+            "midi": 48,
+            "velocity": 0.4882
+        },
+        {
+            "time": 11.249996,
+            "duration": 0.625,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 11.458329,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 11.666662,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 11.874995,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 12.083329,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 12.291662,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 12.499995,
+            "duration": 0.208333,
+            "midi": 43,
+            "velocity": 0.4882
+        },
+        {
+            "time": 12.499995,
+            "duration": 0.625,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 12.708328,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 12.916662,
+            "duration": 0.208333,
+            "midi": 59,
+            "velocity": 0.4882
+        },
+        {
+            "time": 13.124995,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 13.333328,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 13.541661,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 13.749994,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 13.749994,
+            "duration": 0.625,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 13.958328,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 14.166661,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 14.374994,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 14.583327,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 14.791661,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 14.999994,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 14.999994,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 15.208327,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 15.416661,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 15.624994,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 15.833327,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 16.04166,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 16.249993,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 16.458327,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 16.66666,
+            "duration": 0.208333,
+            "midi": 88,
+            "velocity": 0.4882
+        },
+        {
+            "time": 16.874993,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 17.083326,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 17.29166,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 17.499993,
+            "duration": 0.416667,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 17.708326,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 17.91666,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 18.124993,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 18.333326,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 18.541659,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 18.749993,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 18.958326,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 19.166659,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 19.374992,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 19.583326,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 19.791659,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 19.999992,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 19.999992,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 20.208325,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 20.416659,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 20.624992,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 20.833325,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 21.041658,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 21.249992,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 21.249992,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 21.458325,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 21.666658,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 21.874991,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 22.083324,
+            "duration": 0.208333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 22.291658,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 22.499991,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 22.499991,
+            "duration": 0.416666,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 22.708324,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 22.916657,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 23.124991,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 23.333324,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 23.541657,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 23.74999,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 23.958324,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 24.166657,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 24.37499,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 24.583323,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 24.791657,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 24.99999,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 24.99999,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 25.208323,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 25.416656,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 25.62499,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 25.833323,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 26.041656,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 26.24999,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 26.24999,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 26.458323,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 26.666656,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 26.874989,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 27.083323,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 27.291656,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 27.499989,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 27.499989,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 27.708322,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 27.916656,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 28.124989,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 28.333322,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 28.541655,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 28.749989,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 28.749989,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 28.958322,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.166655,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.374988,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.374988,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.374988,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.374988,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.583322,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.583322,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.583322,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.583322,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.791655,
+            "duration": 0.112847,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.791655,
+            "duration": 0.112847,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.791655,
+            "duration": 0.112847,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.791655,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.791655,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.791655,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.904502,
+            "duration": 0.045573,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.952245,
+            "duration": 0.045573,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.999988,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 29.999988,
+            "duration": 0.833333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 30.208321,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 30.416654,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 30.624988,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 30.833321,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 30.833321,
+            "duration": 0.3125,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.041654,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.145821,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.249987,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.249987,
+            "duration": 0.416667,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.458321,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.666654,
+            "duration": 0.208333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.666654,
+            "duration": 0.416666,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 31.874987,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.08332,
+            "duration": 0.208333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.08332,
+            "duration": 0.3125,
+            "midi": 82,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.291654,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.39582,
+            "duration": 0.104167,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.499987,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.499987,
+            "duration": 0.208333,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.70832,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.70832,
+            "duration": 0.208333,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.916654,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.916654,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.916654,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 32.916654,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.124987,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.124987,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.33332,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.33332,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.33332,
+            "duration": 0.208333,
+            "midi": 58,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.33332,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.541653,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.541653,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.749986,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.749986,
+            "duration": 0.416666,
+            "midi": 70,
+            "velocity": 0.4882
+        },
+        {
+            "time": 33.95832,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.166653,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.166653,
+            "duration": 0.392795,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.374986,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.559448,
+            "duration": 0.021701,
+            "midi": 70,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.58332,
+            "duration": 0.104167,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.58332,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.687486,
+            "duration": 0.104167,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.791653,
+            "duration": 0.104167,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.791653,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.895819,
+            "duration": 0.104167,
+            "midi": 70,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.999986,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 34.999986,
+            "duration": 0.833333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 35.208319,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 35.416652,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 35.624986,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 35.833319,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 35.833319,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.041652,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.041652,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.249986,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.249986,
+            "duration": 0.625,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.458319,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.666652,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.874985,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 36.874985,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.083318,
+            "duration": 0.208333,
+            "midi": 50,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.083318,
+            "duration": 0.208333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.083318,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.291652,
+            "duration": 0.208333,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.291652,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.499985,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.499985,
+            "duration": 0.833333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.708318,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 37.916652,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.124985,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.333318,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.333318,
+            "duration": 0.3125,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.541651,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.645818,
+            "duration": 0.104167,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.749984,
+            "duration": 0.104167,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.749984,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.749984,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.854151,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 38.958318,
+            "duration": 0.104167,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.062484,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.166651,
+            "duration": 0.104167,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.270818,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.374984,
+            "duration": 0.104167,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.374984,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.374984,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.479151,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.583317,
+            "duration": 0.104167,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.583317,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.583317,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.687484,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.791651,
+            "duration": 0.104167,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.791651,
+            "duration": 0.208333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.791651,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.791651,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.895817,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.999984,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.999984,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.999984,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 39.999984,
+            "duration": 0.416667,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.104151,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.208317,
+            "duration": 0.104167,
+            "midi": 84,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.312484,
+            "duration": 0.104167,
+            "midi": 83,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.416651,
+            "duration": 0.104167,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.416651,
+            "duration": 0.416666,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.416651,
+            "duration": 0.416666,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.520817,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.624984,
+            "duration": 0.104167,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.72915,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.833317,
+            "duration": 0.104167,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.833317,
+            "duration": 0.416666,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.833317,
+            "duration": 0.416666,
+            "midi": 59,
+            "velocity": 0.4882
+        },
+        {
+            "time": 40.937484,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.04165,
+            "duration": 0.104167,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.145817,
+            "duration": 0.104167,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.249983,
+            "duration": 0.104167,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.249983,
+            "duration": 0.416666,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.35415,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.458317,
+            "duration": 0.104167,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.562483,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.66665,
+            "duration": 0.104167,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.770817,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.874983,
+            "duration": 0.104167,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.874983,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.874983,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 41.97915,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.083317,
+            "duration": 0.104167,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.083317,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.083317,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.187483,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.29165,
+            "duration": 0.104167,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.29165,
+            "duration": 0.208333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.29165,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.29165,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.395816,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.499983,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.499983,
+            "duration": 0.416666,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.499983,
+            "duration": 0.416666,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.499983,
+            "duration": 0.416666,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.60415,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.708316,
+            "duration": 0.104167,
+            "midi": 84,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.812483,
+            "duration": 0.104167,
+            "midi": 83,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.916649,
+            "duration": 0.104167,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.916649,
+            "duration": 0.416667,
+            "midi": 53,
+            "velocity": 0.4882
+        },
+        {
+            "time": 42.916649,
+            "duration": 0.416667,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.020816,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.124983,
+            "duration": 0.104167,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.229149,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.333316,
+            "duration": 0.104167,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.333316,
+            "duration": 0.416666,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.333316,
+            "duration": 0.416666,
+            "midi": 59,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.437483,
+            "duration": 0.104167,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.541649,
+            "duration": 0.104167,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.645816,
+            "duration": 0.104167,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.749983,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.749983,
+            "duration": 0.416666,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.749983,
+            "duration": 0.416666,
+            "midi": 59,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.854149,
+            "duration": 0.104167,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 43.958316,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.062482,
+            "duration": 0.104167,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.166649,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.270816,
+            "duration": 0.104167,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.374982,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.479149,
+            "duration": 0.104167,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.583315,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.687482,
+            "duration": 0.104167,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.791649,
+            "duration": 0.104167,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.895815,
+            "duration": 0.104167,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 44.999982,
+            "duration": 0.625,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 45.624982,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 45.833315,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 46.041648,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 46.249981,
+            "duration": 0.625,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 46.874981,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 47.083315,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 47.291648,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 47.499981,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 47.708314,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 47.916648,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 48.124981,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 48.333314,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 48.541647,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 48.74998,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 48.958314,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 49.166647,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 49.37498,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 49.583314,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 49.791647,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 49.99998,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 49.99998,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 50.208313,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 50.416646,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 50.62498,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 50.833313,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 51.041646,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 51.24998,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 51.24998,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 51.458313,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 51.666646,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 51.874979,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 52.083312,
+            "duration": 0.208333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 52.291646,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 52.499979,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 52.499979,
+            "duration": 0.416666,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 52.708312,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 52.916646,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 53.124979,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 53.333312,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 53.541645,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 53.749978,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 53.958312,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 54.166645,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 54.374978,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 54.583312,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 54.791645,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 54.999978,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 54.999978,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 55.208311,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 55.416644,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 55.624978,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 55.833311,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 56.041644,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 56.249977,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 56.249977,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 56.458311,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 56.666644,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 56.874977,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 57.083311,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 57.291644,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 57.499977,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 57.499977,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 57.70831,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 57.916643,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 58.124977,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 58.33331,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 58.541643,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 58.749977,
+            "duration": 0.208333,
+            "midi": 48,
+            "velocity": 0.4882
+        },
+        {
+            "time": 58.749977,
+            "duration": 0.625,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 58.95831,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 59.166643,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 59.374976,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 59.583309,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 59.791643,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 59.999976,
+            "duration": 0.208333,
+            "midi": 43,
+            "velocity": 0.4882
+        },
+        {
+            "time": 59.999976,
+            "duration": 0.625,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 60.208309,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 60.416643,
+            "duration": 0.208333,
+            "midi": 59,
+            "velocity": 0.4882
+        },
+        {
+            "time": 60.624976,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 60.833309,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 61.041642,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 61.249975,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 61.249975,
+            "duration": 0.625,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 61.458309,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 61.666642,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 61.874975,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 62.083309,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 62.291642,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 62.499975,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 62.499975,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 62.708308,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 62.916641,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 63.124975,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 63.333308,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 63.541641,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 63.749975,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 63.958308,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 64.166641,
+            "duration": 0.208333,
+            "midi": 88,
+            "velocity": 0.4882
+        },
+        {
+            "time": 64.374974,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 64.583308,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 64.791641,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 64.999974,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 65.208307,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 65.41664,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 65.624974,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 65.833307,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 66.04164,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 66.249973,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 66.458307,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 66.66664,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 66.874973,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 67.083307,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 67.29164,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 67.499973,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 67.499973,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 67.708306,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 67.91664,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 68.124973,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 68.333306,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 68.541639,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 68.749972,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 68.749972,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 68.958306,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 69.166639,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 69.374972,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 69.583305,
+            "duration": 0.208333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 69.791639,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 69.999972,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 69.999972,
+            "duration": 0.416667,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 70.208305,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 70.416639,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 70.624972,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 70.833305,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 71.041638,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 71.249972,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 71.458305,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 71.666638,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 71.874971,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 72.083304,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 72.291638,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 72.499971,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 72.499971,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 72.708304,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 72.916637,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 73.124971,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 73.333304,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 73.541637,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 73.749971,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 73.749971,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 73.958304,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 74.166637,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 74.37497,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 74.583303,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 74.791637,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 74.99997,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 74.99997,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 75.208303,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 75.416636,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 75.62497,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 75.833303,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.041636,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.24997,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.24997,
+            "duration": 1.249999,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.24997,
+            "duration": 1.249999,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.24997,
+            "duration": 1.249999,
+            "midi": 70,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.24997,
+            "duration": 1.249999,
+            "midi": 73,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.458303,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.666636,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 76.874969,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.083303,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.291636,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.499969,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.499969,
+            "duration": 0.833333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.499969,
+            "duration": 0.833333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.499969,
+            "duration": 0.833333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.708302,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 77.916635,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.124969,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.333302,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.333302,
+            "duration": 0.208333,
+            "midi": 73,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.333302,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.541635,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.541635,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.541635,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.749968,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.749968,
+            "duration": 0.833333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.749968,
+            "duration": 0.833333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.749968,
+            "duration": 0.833333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 78.958302,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.166635,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.374968,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.583302,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.583302,
+            "duration": 0.416666,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.583302,
+            "duration": 0.416666,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.583302,
+            "duration": 0.416666,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.791635,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.999968,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.999968,
+            "duration": 1.25,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.999968,
+            "duration": 1.25,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 79.999968,
+            "duration": 1.25,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 80.208301,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 80.416635,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 80.624968,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 80.833301,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.041634,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.249967,
+            "duration": 0.208333,
+            "midi": 38,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.249967,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.249967,
+            "duration": 0.833333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.249967,
+            "duration": 0.833333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.458301,
+            "duration": 0.208333,
+            "midi": 38,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.458301,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.666634,
+            "duration": 0.208333,
+            "midi": 38,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.666634,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.874967,
+            "duration": 0.208333,
+            "midi": 38,
+            "velocity": 0.4882
+        },
+        {
+            "time": 81.874967,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.083301,
+            "duration": 0.208333,
+            "midi": 38,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.083301,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.083301,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.083301,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.291634,
+            "duration": 0.208333,
+            "midi": 38,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.291634,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.291634,
+            "duration": 0.208333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.291634,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.499967,
+            "duration": 0.208333,
+            "midi": 39,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.499967,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.499967,
+            "duration": 0.833333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.499967,
+            "duration": 0.833333,
+            "midi": 66,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.499967,
+            "duration": 0.833333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.7083,
+            "duration": 0.208333,
+            "midi": 39,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.7083,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.916634,
+            "duration": 0.208333,
+            "midi": 39,
+            "velocity": 0.4882
+        },
+        {
+            "time": 82.916634,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.124967,
+            "duration": 0.208333,
+            "midi": 39,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.124967,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.3333,
+            "duration": 0.208333,
+            "midi": 39,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.3333,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.3333,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.3333,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.541633,
+            "duration": 0.208333,
+            "midi": 39,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.541633,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.749966,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.749966,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.749966,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.749966,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.9583,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 83.9583,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.166633,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.166633,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.166633,
+            "duration": 0.416666,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.166633,
+            "duration": 0.416666,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.374966,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.374966,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.583299,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.583299,
+            "duration": 0.208333,
+            "midi": 44,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.583299,
+            "duration": 0.416667,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.583299,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.791633,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.791633,
+            "duration": 0.208333,
+            "midi": 44,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.999966,
+            "duration": 0.208333,
+            "midi": 33,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.999966,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.999966,
+            "duration": 1.25,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 84.999966,
+            "duration": 1.25,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 85.208299,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 85.416633,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 85.624966,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 85.833299,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.041632,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.249966,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.249966,
+            "duration": 1.25,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.249966,
+            "duration": 1.25,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.249966,
+            "duration": 1.25,
+            "midi": 70,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.249966,
+            "duration": 1.25,
+            "midi": 73,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.458299,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.666632,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 86.874965,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.083298,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.291632,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.499965,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.499965,
+            "duration": 0.833333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.499965,
+            "duration": 0.833333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.499965,
+            "duration": 0.833333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.708298,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 87.916631,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.124965,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.333298,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.333298,
+            "duration": 0.208333,
+            "midi": 73,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.333298,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.541631,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.541631,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.541631,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.749965,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.749965,
+            "duration": 0.833333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.749965,
+            "duration": 0.833333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 88.958298,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.166631,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.374964,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.583298,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.583298,
+            "duration": 0.416667,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.583298,
+            "duration": 0.416667,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.791631,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.999964,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.999964,
+            "duration": 1.25,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 89.999964,
+            "duration": 1.25,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 90.208297,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 90.41663,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 90.624964,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 90.833297,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.04163,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.249964,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.249964,
+            "duration": 0.833333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.249964,
+            "duration": 0.833333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.458297,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.66663,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 91.874963,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.083297,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.083297,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.083297,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.29163,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.29163,
+            "duration": 0.208333,
+            "midi": 63,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.29163,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.499963,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.499963,
+            "duration": 0.833333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.499963,
+            "duration": 0.833333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.499963,
+            "duration": 0.833333,
+            "midi": 70,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.708296,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 92.916629,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.124963,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.333296,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.333296,
+            "duration": 0.416666,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.333296,
+            "duration": 0.416666,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.333296,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.541629,
+            "duration": 0.208333,
+            "midi": 46,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.749962,
+            "duration": 0.208333,
+            "midi": 47,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.749962,
+            "duration": 0.833333,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.749962,
+            "duration": 0.833333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.749962,
+            "duration": 0.833333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 93.958296,
+            "duration": 0.208333,
+            "midi": 47,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.166629,
+            "duration": 0.208333,
+            "midi": 47,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.374962,
+            "duration": 0.208333,
+            "midi": 47,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.583296,
+            "duration": 0.208333,
+            "midi": 47,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.583296,
+            "duration": 0.416666,
+            "midi": 62,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.583296,
+            "duration": 0.416666,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.583296,
+            "duration": 0.416666,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.791629,
+            "duration": 0.208333,
+            "midi": 47,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.999962,
+            "duration": 0.833333,
+            "midi": 48,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.999962,
+            "duration": 0.833333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.999962,
+            "duration": 0.833333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 94.999962,
+            "duration": 0.833333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 96.249961,
+            "duration": 0.416667,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 96.249961,
+            "duration": 0.416667,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 96.249961,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 96.249961,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 97.499961,
+            "duration": 0.138889,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 97.499961,
+            "duration": 0.416667,
+            "midi": 33,
+            "velocity": 0.4882
+        },
+        {
+            "time": 97.63885,
+            "duration": 0.138889,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 97.777739,
+            "duration": 0.138889,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 97.916628,
+            "duration": 0.138889,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.055516,
+            "duration": 0.138889,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.194405,
+            "duration": 0.138889,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.333294,
+            "duration": 0.138889,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.333294,
+            "duration": 0.416667,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.333294,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.333294,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.472183,
+            "duration": 0.138889,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.611072,
+            "duration": 0.138889,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.749961,
+            "duration": 0.138889,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.749961,
+            "duration": 0.416667,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.749961,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.749961,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 98.888849,
+            "duration": 0.138889,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.027738,
+            "duration": 0.138889,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.166627,
+            "duration": 0.138889,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.305516,
+            "duration": 0.138889,
+            "midi": 84,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.444405,
+            "duration": 0.138889,
+            "midi": 88,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.583293,
+            "duration": 0.138889,
+            "midi": 86,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.583293,
+            "duration": 0.416667,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.583293,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.583293,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.722182,
+            "duration": 0.138889,
+            "midi": 84,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.861071,
+            "duration": 0.138889,
+            "midi": 83,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.99996,
+            "duration": 0.138889,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.99996,
+            "duration": 0.416667,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.99996,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 99.99996,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.138849,
+            "duration": 0.138889,
+            "midi": 84,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.277738,
+            "duration": 0.138889,
+            "midi": 88,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.416627,
+            "duration": 0.138889,
+            "midi": 93,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.555515,
+            "duration": 0.138889,
+            "midi": 96,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.694404,
+            "duration": 0.138889,
+            "midi": 100,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.833293,
+            "duration": 0.138889,
+            "midi": 98,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.833293,
+            "duration": 0.416667,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.833293,
+            "duration": 0.416667,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.833293,
+            "duration": 0.416667,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 100.972182,
+            "duration": 0.138889,
+            "midi": 96,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.111071,
+            "duration": 0.138889,
+            "midi": 95,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.24996,
+            "duration": 0.138889,
+            "midi": 94,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.24996,
+            "duration": 0.416666,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.24996,
+            "duration": 0.416666,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.24996,
+            "duration": 0.416666,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.388848,
+            "duration": 0.138889,
+            "midi": 93,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.527737,
+            "duration": 0.138889,
+            "midi": 92,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.666626,
+            "duration": 0.138889,
+            "midi": 91,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.805515,
+            "duration": 0.138889,
+            "midi": 90,
+            "velocity": 0.4882
+        },
+        {
+            "time": 101.944404,
+            "duration": 0.138889,
+            "midi": 89,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.083292,
+            "duration": 0.138889,
+            "midi": 88,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.222181,
+            "duration": 0.138889,
+            "midi": 87,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.36107,
+            "duration": 0.138889,
+            "midi": 86,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.499959,
+            "duration": 0.138889,
+            "midi": 85,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.638848,
+            "duration": 0.138889,
+            "midi": 84,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.777737,
+            "duration": 0.138889,
+            "midi": 83,
+            "velocity": 0.4882
+        },
+        {
+            "time": 102.916625,
+            "duration": 0.138889,
+            "midi": 82,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.055514,
+            "duration": 0.138889,
+            "midi": 81,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.194403,
+            "duration": 0.138889,
+            "midi": 80,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.333292,
+            "duration": 0.138889,
+            "midi": 79,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.472181,
+            "duration": 0.138889,
+            "midi": 78,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.61107,
+            "duration": 0.138889,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.749959,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 103.958292,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 104.166625,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 104.374958,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 104.583292,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 104.791625,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 104.999958,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 104.999958,
+            "duration": 0.416666,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 105.208291,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 105.416624,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 105.624958,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 105.833291,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 106.041624,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 106.249957,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 106.249957,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 106.458291,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 106.666624,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 106.874957,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 107.083291,
+            "duration": 0.208333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 107.291624,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 107.499957,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 107.499957,
+            "duration": 0.416667,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 107.70829,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 107.916624,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 108.124957,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 108.33329,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 108.541623,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 108.749956,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 108.95829,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 109.166623,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 109.374956,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 109.58329,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 109.791623,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 109.999956,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 109.999956,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 110.208289,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 110.416623,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 110.624956,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 110.833289,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 111.041622,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 111.249955,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 111.249955,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 111.458289,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 111.666622,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 111.874955,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 112.083288,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 112.291622,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 112.499955,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 112.499955,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 112.708288,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 112.916622,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 113.124955,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 113.333288,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 113.541621,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 113.749955,
+            "duration": 0.208333,
+            "midi": 48,
+            "velocity": 0.4882
+        },
+        {
+            "time": 113.749955,
+            "duration": 0.625,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 113.958288,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 114.166621,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 114.374954,
+            "duration": 0.208333,
+            "midi": 67,
+            "velocity": 0.4882
+        },
+        {
+            "time": 114.583287,
+            "duration": 0.208333,
+            "midi": 77,
+            "velocity": 0.4882
+        },
+        {
+            "time": 114.791621,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 114.999954,
+            "duration": 0.208333,
+            "midi": 43,
+            "velocity": 0.4882
+        },
+        {
+            "time": 114.999954,
+            "duration": 0.625,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 115.208287,
+            "duration": 0.208333,
+            "midi": 55,
+            "velocity": 0.4882
+        },
+        {
+            "time": 115.41662,
+            "duration": 0.208333,
+            "midi": 59,
+            "velocity": 0.4882
+        },
+        {
+            "time": 115.624954,
+            "duration": 0.208333,
+            "midi": 65,
+            "velocity": 0.4882
+        },
+        {
+            "time": 115.833287,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 116.04162,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 116.249954,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 116.249954,
+            "duration": 0.625,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 116.458287,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 116.66662,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 116.874953,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 117.083286,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 117.29162,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 117.499953,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 117.499953,
+            "duration": 0.416666,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 117.708286,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 117.916619,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 118.124953,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 118.333286,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 118.541619,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 118.749953,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 118.958286,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 119.166619,
+            "duration": 0.208333,
+            "midi": 88,
+            "velocity": 0.4882
+        },
+        {
+            "time": 119.374952,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 119.583286,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 119.791619,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 119.999952,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 120.208285,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 120.416618,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 120.624952,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 120.833285,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 121.041618,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 121.249951,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 121.458285,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 121.666618,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 121.874951,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 122.083285,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 122.291618,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 122.499951,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 122.499951,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 122.708284,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 122.916618,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 123.124951,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 123.333284,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 123.541617,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 123.74995,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 123.74995,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 123.958284,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 124.166617,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 124.37495,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 124.583283,
+            "duration": 0.208333,
+            "midi": 68,
+            "velocity": 0.4882
+        },
+        {
+            "time": 124.791617,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 124.99995,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 124.99995,
+            "duration": 0.416667,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 125.208283,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 125.416617,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 125.62495,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 125.833283,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 126.041616,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 126.249949,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 126.458283,
+            "duration": 0.208333,
+            "midi": 75,
+            "velocity": 0.4882
+        },
+        {
+            "time": 126.666616,
+            "duration": 0.208333,
+            "midi": 76,
+            "velocity": 0.4882
+        },
+        {
+            "time": 126.874949,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 127.083282,
+            "duration": 0.208333,
+            "midi": 74,
+            "velocity": 0.4882
+        },
+        {
+            "time": 127.291616,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 127.499949,
+            "duration": 0.208333,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 127.499949,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 127.708282,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 127.916616,
+            "duration": 0.208333,
+            "midi": 57,
+            "velocity": 0.4882
+        },
+        {
+            "time": 128.124949,
+            "duration": 0.208333,
+            "midi": 60,
+            "velocity": 0.4882
+        },
+        {
+            "time": 128.333282,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 128.541615,
+            "duration": 0.208333,
+            "midi": 69,
+            "velocity": 0.4882
+        },
+        {
+            "time": 128.749948,
+            "duration": 0.208333,
+            "midi": 40,
+            "velocity": 0.4882
+        },
+        {
+            "time": 128.749948,
+            "duration": 0.416667,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 128.958282,
+            "duration": 0.208333,
+            "midi": 52,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.166615,
+            "duration": 0.208333,
+            "midi": 56,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.374948,
+            "duration": 0.208333,
+            "midi": 64,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.583281,
+            "duration": 0.208333,
+            "midi": 72,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.791615,
+            "duration": 0.208333,
+            "midi": 71,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.999948,
+            "duration": 0.416667,
+            "midi": 33,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.999948,
+            "duration": 0.416667,
+            "midi": 45,
+            "velocity": 0.4882
+        },
+        {
+            "time": 129.999948,
+            "duration": 0.416667,
+            "midi": 69,
+            "velocity": 0.4882
+        }
+    ]
+}
